@@ -15,9 +15,9 @@ headers = {"User-Agent": "TrendPulse/1.0"}
 categories = {
     "technology": ["ai", "software", "tech", "code", "computer", "data", "cloud", "api", "gpu", "llm"],
     "worldnews": ["war", "government", "country", "president", "election", "climate", "attack", "global"],
-    "sports": ["nfl", "nba", "fifa", "sport", "game", "team", "player", "league", "championship"],
-    "science": ["research", "study", "space", "physics", "biology", "discovery", "nasa", "genome"],
-    "entertainment": ["movie", "film", "music", "netflix", "game", "book", "show", "award", "streaming"]
+    "sports": ["sport", "game", "team", "player", "league", "match", "tournament", "cricket", "football"],
+    "science": ["research", "study", "space", "physics", "biology", "discovery", "nasa", "experiment"],
+    "entertainment": ["movie", "film", "music", "netflix", "game", "book", "show", "series", "tv"]
 }
 
 # Function to assign category

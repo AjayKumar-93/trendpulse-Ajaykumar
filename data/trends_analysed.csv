@@ -1,0 +1,88 @@
+post_id,title,subreddit,score,num_comments,author,collected_at,engagement,is_popular
+47597085,Claude Code Unpacked : A visual guide,technology,683,217,autocracy101,2026-04-01 19:08:05,0.3172514619883041,True
+47599956,Show HN: Sycamore – next gen Rust UI library powered by fine-grained reactivity,technology,23,18,lukechu10,2026-04-01 19:08:06,0.75,False
+47571183,Show HN: CLI to order groceries via reverse-engineered REWE API (Haskell),technology,129,48,wazHFsRy,2026-04-01 19:08:10,0.36923076923076925,False
+47593422,"Show HN: 1-Bit Bonsai, the First Commercially Viable 1-Bit LLMs",technology,316,124,PrismML,2026-04-01 19:08:16,0.3911671924290221,True
+47586778,"The Claude Code Source Leak: fake tools, frustration regexes, undercover mode",technology,1250,506,alex000kim,2026-04-01 19:08:23,0.4044764188649081,True
+47600244,CEO of largest public hospital says he's ready to replace radiologists with AI,technology,10,20,thunderbong,2026-04-01 19:08:24,1.8181818181818181,False
+47592755,OpenAI closes funding round at an $852B valuation,technology,476,432,surprisetalk,2026-04-01 19:08:28,0.9056603773584906,True
+47599510,A Mysterious Numbers Station Is Broadcasting Through the Iran War,worldnews,30,33,thinkingemote,2026-04-01 19:08:32,1.064516129032258,False
+47586614,Open source CAD in the browser (Solvespace),science,348,109,phkahler,2026-04-01 19:08:33,0.3123209169054441,True
+47593634,Ordinary Lab Gloves May Have Skewed Microplastic Data,technology,122,43,WaitWaitWha,2026-04-01 19:08:37,0.34959349593495936,False
+47589856,Show HN: Postgres extension for BM25 relevance-ranked full-text search,entertainment,171,47,tjgreen,2026-04-01 19:08:40,0.27325581395348836,True
+47562342,Digitizing photos from the 1998 Game Boy Camera,sports,59,14,rockbruno,2026-04-01 19:08:41,0.23333333333333334,False
+47558733,From 300KB to 69KB per Token: How LLM Architectures Solve the KV Cache Problem,technology,142,11,future-shock-ai,2026-04-01 19:08:43,0.07692307692307693,False
+47546775,Back to FreeBSD – Part 2 – Jails,technology,105,26,vermaden,2026-04-01 19:08:44,0.24528301886792453,False
+47592462,I traced my traffic through a home Tailscale exit node,technology,121,63,stonecharioteer,2026-04-01 19:08:50,0.5163934426229508,False
+47541746,Show HN: Forkrun – NUMA-aware shell parallelizer (50×–400× faster than parallel),worldnews,137,35,jkool702,2026-04-01 19:08:51,0.2536231884057971,False
+47584795,Why the US Navy won't blast the Iranians and 'open' Strait of Hormuz,technology,410,1089,KoftaBob,2026-04-01 19:08:54,2.6496350364963503,True
+47588349,GitHub Monaspace Case Study,science,140,47,homebrewer,2026-04-01 19:08:55,0.3333333333333333,False
+47599970,"Iran threatens Nvidia, Apple and other 18 tech companies",technology,8,1,johnbarron,2026-04-01 19:09:01,0.1111111111111111,False
+47594804,Show HN: Claude Code rewritten as a bash script,technology,34,7,rpst,2026-04-01 19:09:03,0.2,False
+47583959,Accidentally created my first fork bomb with Claude Code,technology,70,18,offbyone42,2026-04-01 19:09:10,0.2535211267605634,False
+47587866,Microsoft: Copilot is for entertainment purposes only,technology,536,191,lpcvoid,2026-04-01 19:09:12,0.35567970204841715,True
+47592626,Super Micro Computer Investors Look for Exits,technology,40,19,malindasp,2026-04-01 19:09:14,0.4634146341463415,False
+47584540,Claude Code's source code has been leaked via a map file in their NPM registry,technology,2004,989,treexs,2026-04-01 19:09:17,0.49326683291770573,True
+47586176,Claude Code users hitting usage limits 'way faster than expected',technology,311,203,samizdis,2026-04-01 19:09:18,0.6506410256410257,True
+47598415,A million new SpaceX satellites will destroy the night sky,science,24,23,01-_-,2026-04-01 19:09:19,0.92,False
+47587597,Ask HN: Distributed data centers in our basements,technology,67,62,cmos,2026-04-01 19:09:22,0.9117647058823529,False
+47589370,Securing Elliptic Curve Cryptocurrencies Against Quantum Vulnerabilities [pdf],technology,46,28,jandrewrogers,2026-04-01 19:09:25,0.5957446808510638,False
+47577761,Fedware: Government apps that spy harder than the apps they ban,worldnews,670,268,speckx,2026-04-01 19:09:28,0.39940387481371087,True
+47578086,Vulnerability research is cooked,science,248,167,pedro84,2026-04-01 19:09:30,0.6706827309236948,True
+47555035,"Show HN: Loreline, narrative language transpiled via Haxe: C++/C#/JS/Java/Py/Lua",entertainment,67,20,jeremyfa,2026-04-01 19:09:34,0.29411764705882354,False
+47588324,Show HN: Sundial – a new way to look at a weather forecast,entertainment,48,19,izaidi,2026-04-01 19:09:53,0.3877551020408163,False
+47582056,Mr. Chatterbox is a Victorian-era ethically trained model,technology,88,51,y1n0,2026-04-01 19:09:54,0.5730337078651685,False
+47548164,"Researchers find 3,500-year-old loom that reveals textile revolution",science,130,19,geox,2026-04-01 19:09:56,0.1450381679389313,False
+47572771,Mathematical methods and human thought in the age of AI,technology,212,90,zaikunzhang,2026-04-01 19:09:57,0.4225352112676056,True
+47566865,ChatGPT won't let you type until Cloudflare reads your React state,technology,973,615,alberto-m,2026-04-01 19:09:59,0.6314168377823408,True
+47578572,Turning a MacBook into a touchscreen with $1 of hardware (2018),worldnews,403,214,HughParry,2026-04-01 19:10:03,0.5297029702970297,True
+47566143,My MacBook keyboard is broken and it's insanely expensive to fix,entertainment,379,532,TobiasBerg,2026-04-01 19:10:29,1.4,True
+47585860,"In Expanding de Sitter Space, Quantum Mechanics Gets More Elusive",science,31,2,pseudolus,2026-04-01 19:10:31,0.0625,False
+47575403,CodingFont: A game to help you pick a coding font,sports,482,233,nvahalik,2026-04-01 19:10:47,0.4824016563146998,True
+47595721,Iran's Revolutionary Guards Declares War on Silicon Valley,worldnews,17,11,mikelgan,2026-04-01 19:11:09,0.6111111111111112,False
+47557299,Hardware Image Compression,worldnews,72,15,luu,2026-04-01 19:11:14,0.2054794520547945,False
+47590153,Facial Recognition Errors Affect Millions Globally,worldnews,6,0,pseudolus,2026-04-01 19:11:28,0.0,False
+47589451,Show HN: Hyprmoncfg – Terminal-based monitor config manager for Hyprland,entertainment,11,4,earcar,2026-04-01 19:11:35,0.3333333333333333,False
+47592280,Show HN: Multi-agent autoresearch for ANE inference beats Apple's CoreML by 6×,science,6,0,christinetyip,2026-04-01 19:11:40,0.0,False
+47596125,Intel SGX: Global Wrapping Key Extracted,worldnews,14,3,fogzen,2026-04-01 19:11:46,0.2,False
+47587191,Show HN: Rust UEFI UI Lib,entertainment,6,2,supernihil,2026-04-01 19:12:02,0.2857142857142857,False
+47593627,NASA Teams Readying Artemis II Moon Rocket for Launch,sports,10,0,benlarweh,2026-04-01 19:12:07,0.0,False
+47558094,Show HN: QuickBEAM – run JavaScript as supervised Erlang/OTP processes,entertainment,110,16,dannote,2026-04-01 19:12:08,0.14414414414414414,False
+47589900,Show HN: Lazy-tool: reducing prompt bloat in MCP-based agent workflows,entertainment,21,2,like-to-code1,2026-04-01 19:12:11,0.09090909090909091,False
+47595658,Modern physics is forcing us to rethink existence – Michelle Thaller: Interview [video],science,7,0,cinquemb,2026-04-01 19:12:39,0.0,False
+47567049,Show HN: Crazierl – An Erlang Operating System,entertainment,72,14,toast0,2026-04-01 19:12:42,0.1917808219178082,False
+47563103,"Show HN: BreezePDF – Free, in-browser PDF editor",entertainment,96,46,philjohnson,2026-04-01 19:13:12,0.4742268041237113,False
+47540833,Hold on to Your Hardware,worldnews,661,533,LucidLynx,2026-04-01 19:13:22,0.8051359516616314,True
+47575910,Show HN: A 3D Body Scan for Nine Cents – Without SMPL,entertainment,17,4,arkadiuss,2026-04-01 19:13:31,0.2222222222222222,False
+47565831,"Show HN: I made a ""programming language"" looking for feedback",entertainment,37,39,alonsovm,2026-04-01 19:13:41,1.0263157894736843,False
+47571401,Show HN: The Alphabetical Clock,entertainment,40,24,secretdark,2026-04-01 19:13:44,0.5853658536585366,False
+47594009,Game Pirates Beat Denuvo with Hypervisor Bypasses,sports,8,0,ls612,2026-04-01 19:13:57,0.0,False
+47556033,rpg.actor Game Jam,sports,80,6,Kye,2026-04-01 19:14:04,0.07407407407407407,False
+47546911,Capability-Based Security for Redox: Namespace and CWD as Capabilities,science,64,9,ejplatzer,2026-04-01 19:14:25,0.13846153846153847,False
+47594384,The Typography of 2001: A Space Odyssey,science,6,0,ryanthomson,2026-04-01 19:14:31,0.0,False
+47571705,Sad Story of Soviet Compact Disc Players,sports,9,1,thenthenthen,2026-04-01 19:14:33,0.1,False
+47594181,"Starlink satellite breaks apart into ""objects""; SpaceX confirms ""anomaly""",science,11,1,SilverElfin,2026-04-01 19:14:37,0.08333333333333333,False
+47580221,Show HN: Rusdantic,entertainment,5,0,mmgehlot,2026-04-01 19:15:03,0.0,False
+47578109,How Iran is making a mint from the current war,worldnews,56,82,Jimmc414,2026-04-01 19:15:05,1.4385964912280702,False
+47589735,Show HN: Wageslave – I quit my soul sucking job to make a game about it,sports,10,5,stonecauldron,2026-04-01 19:15:07,0.45454545454545453,False
+47563177,"Show HN: Payphone Tag is territory game using Australia's 15,000 payphones",sports,20,9,gangerang,2026-04-01 19:15:11,0.42857142857142855,False
+47549160,Show HN: Twitch Roulette – Find live streamers who need views the most,entertainment,179,94,ellg,2026-04-01 19:15:21,0.5222222222222223,True
+47572857,Show HN: Heartbeat – A simple public page for your real-world and online status,entertainment,12,11,ipster_io,2026-04-01 19:15:24,0.8461538461538461,False
+47596300,Google warns quantum computing may break Bitcoin earlier than thought,worldnews,7,2,ryan_j_naughton,2026-04-01 19:15:32,0.25,False
+47591471,Palantir in Focus Regarding Alleged US Attack on School in Iran,worldnews,9,4,lschueller,2026-04-01 19:15:39,0.4,False
+47576904,"OpenClaw: The Complete 2026 Deep Dive(Install, Cost, Hardware, Reviews and More)",worldnews,26,4,svrbvr,2026-04-01 19:15:50,0.14814814814814814,False
+47578918,Are you team MCP or team CLI?,sports,15,15,sharath39,2026-04-01 19:15:54,0.9375,False
+47566392,The Comedy of Errors That Was the First-Ever Space Walk,science,12,0,rbanffy,2026-04-01 19:16:02,0.0,False
+47565652,Show HN: I made a free list of 100 places to promote your SaaS,entertainment,21,2,rosennn,2026-04-01 19:16:05,0.09090909090909091,False
+47562440,"Show HN: Agent Orchestrator, a local-first Harness Engineering control plane",entertainment,14,0,gpgkd906,2026-04-01 19:16:06,0.0,False
+47565542,Show HN: Timezone App – Visual meeting scheduler for distributed teams,sports,19,5,choogi,2026-04-01 19:16:12,0.25,False
+47545355,Show HN: Foundry: a Markdown-first CMS written in Go,entertainment,31,8,nsayoda,2026-04-01 19:16:23,0.25,False
+47575950,Bitwarden integrates with OneCLI agent vault,worldnews,63,43,sudo_chmod,2026-04-01 19:16:28,0.671875,False
+47553516,No one is happy with NASA's new idea for private space stations,science,90,84,rbanffy,2026-04-01 19:16:38,0.9230769230769231,False
+47541438,Show HN: Grafana TUI – Browse Grafana dashboards in the terminal,entertainment,24,8,lmazgon,2026-04-01 19:16:45,0.32,False
+47580538,Apollo's impatient old-timers are rooting for NASA's return to the moon,science,14,0,devonnull,2026-04-01 19:16:52,0.0,False
+47580350,Show HN: 30u30.fyi – Is your startup founder on Forbes' most fraudulent list?,entertainment,245,100,not-chatgpt,2026-04-01 19:17:03,0.4065040650406504,True
+47574862,"Hackers now exploit critical F5 BIG-IP flaw in attacks, patch now",worldnews,21,0,Brajeshwar,2026-04-01 19:17:08,0.0,False
+47562927,Key E-3 AWACS Damaged in Iranian Attack,worldnews,45,14,inaros,2026-04-01 19:17:10,0.30434782608695654,False
+47549197,Show HN: Open Source 'Conductor + Ghostty',entertainment,21,10,nwparker,2026-04-01 19:17:21,0.45454545454545453,False
+47579217,Zelensky says allies asked him to scale back attacks on Russian energy,worldnews,46,6,tartoran,2026-04-01 19:17:28,0.1276595744680851,False
